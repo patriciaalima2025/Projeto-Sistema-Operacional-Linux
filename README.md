@@ -1,3 +1,3 @@
-# Projeto de Sistemas Operacionais - FGV
+# Projetos Patricia ADS - FGV
 
 Este é o projeto final da disciplina de Sistemas Operacionais.
